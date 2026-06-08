@@ -1,0 +1,7 @@
+models/whisper-small-int8-edge/model.bin
+models/whisper-medium-int8-edge/model.bin
+__pycache__/
+*.pyc
+*.log
+venv/
+.env
